@@ -38,7 +38,7 @@ require (
 	go.etcd.io/bbolt v1.4.3
 	go.podman.io/storage v1.60.0
 	golang.org/x/crypto v0.41.0
-	golang.org/x/oauth2 v0.30.0
+	golang.org/x/oauth2 v0.31.0
 	golang.org/x/sync v0.16.0
 	golang.org/x/term v0.34.0
 	gopkg.in/yaml.v3 v3.0.1
